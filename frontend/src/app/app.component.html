@@ -1,0 +1,661 @@
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">SchemaPulse</div>
+      <div class="brand-sub">Control Plane v0.1.0</div>
+    </div>
+
+    <nav aria-label="Control plane sections">
+      <button type="button" class="nav-btn" [class.active]="section === 'overview'" [attr.aria-current]="section === 'overview' ? 'page' : null" (click)="navigate('overview')">Overview</button>
+      <button type="button" class="nav-btn" [class.active]="section === 'catalog'" [attr.aria-current]="section === 'catalog' ? 'page' : null" (click)="navigate('catalog')">Schema Catalog</button>
+      <button type="button" class="nav-btn" [class.active]="section === 'context'" [attr.aria-current]="section === 'context' ? 'page' : null" (click)="navigate('context')">VeriLoop Contract</button>
+      <button type="button" class="nav-btn" [class.active]="section === 'sandbox'" [attr.aria-current]="section === 'sandbox' ? 'page' : null" (click)="navigate('sandbox')">SQL Sandbox</button>
+      <button type="button" class="nav-btn" [class.active]="section === 'tenants'" [attr.aria-current]="section === 'tenants' ? 'page' : null" (click)="navigate('tenants')">Multi-Tenancy</button>
+      <button type="button" class="nav-btn" [class.active]="section === 'health'" [attr.aria-current]="section === 'health' ? 'page' : null" (click)="navigate('health')">Index Health</button>
+      <button type="button" class="nav-btn" [class.active]="section === 'migrations'" [attr.aria-current]="section === 'migrations' ? 'page' : null" (click)="navigate('migrations')">Zero-Downtime DDL</button>
+      <button type="button" class="nav-btn" [class.active]="section === 'llm'" [attr.aria-current]="section === 'llm' ? 'page' : null" (click)="navigate('llm')">Dynamic LLM</button>
+      <button type="button" class="nav-btn" [class.active]="section === 'logs'" [attr.aria-current]="section === 'logs' ? 'page' : null" (click)="navigate('logs')">Live Logs</button>
+      <button type="button" class="nav-btn" [class.active]="section === 'auth'" [attr.aria-current]="section === 'auth' ? 'page' : null" (click)="navigate('auth')">Auth Console</button>
+    </nav>
+
+    <div class="sidebar-foot">
+      @if (user) {
+        <div class="user-chip">{{ user.email }} ({{ user.role }})</div>
+        <button type="button" class="btn-secondary small" (click)="signOut()">Sign Out</button>
+      } @else {
+        <div class="user-chip">Read-only viewer</div>
+        <button type="button" class="btn-secondary small" (click)="navigate('auth')">Admin Sign In</button>
+      }
+    </div>
+  </aside>
+
+  <main class="main">
+    <div aria-live="polite" class="visually-hidden">{{ validationAnnouncement }}</div>
+
+    @if (statusBanner) {
+      <div class="banner banner-ok" role="status">{{ statusBanner }}</div>
+    }
+    @if (errorBanner) {
+      <div class="banner banner-err" role="alert">{{ errorBanner }}</div>
+    }
+
+    <!-- OVERVIEW -->
+    @if (section === 'overview') {
+      <header class="page-header">
+        <h1>AI Database Control Plane</h1>
+        <p>Foundation and runtime manager for Service #3 (VeriLoop): semantic schema cataloging, tenant isolation, pgvector/index tuning, zero-downtime DDL, and sqlglot read-only SQL sandboxing.</p>
+      </header>
+
+      @if (ready) {
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Database Mode</span>
+            <strong class="kpi-value">{{ ready.database.primary_mode }}</strong>
+            <span class="kpi-meta">pgvector: {{ ready.database.pgvector_enabled ? 'enabled' : 'local fallback' }}</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Dictionary Index</span>
+            <strong class="kpi-value">{{ ready.vector_index.mode }}</strong>
+            <span class="kpi-meta">{{ ready.vector_index.indexed_entries }} indexed entries</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Cache &amp; Artifacts</span>
+            <strong class="kpi-value">{{ ready.cache.mode }}</strong>
+            <span class="kpi-meta">Objects: {{ ready.object_store.mode }} ({{ ready.object_store.object_count }})</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Active LLM</span>
+            <strong class="kpi-value">{{ ready.llm.status }}</strong>
+            <span class="kpi-meta">{{ ready.llm.active_model }} ({{ ready.llm.effective_max_tokens }})</span>
+          </div>
+        </div>
+      }
+
+      <div class="panel">
+        <h2>Service #2 to Service #3 Workflow</h2>
+        <ol class="flow-list">
+          <li><strong>Catalog Discovery:</strong> Run LangGraph profiler across PostgreSQL, YugabyteDB, and Milvus to translate cryptic names like <code>lrit_ddp_regular_mst</code> into plain English.</li>
+          <li><strong>Contract Export:</strong> VeriLoop calls <code>POST /schema/context</code> before generating SQL so the LLM never hallucinates table or column names.</li>
+          <li><strong>Guardrailed Execution:</strong> Queries pass through <code>sqlglot</code> AST validation, mandatory <code>tenant_id</code> injection, <code>LIMIT</code> enforcement, and <code>EXPLAIN</code> cost checks.</li>
+        </ol>
+        <div class="action-row">
+          <button type="button" class="btn-primary" (click)="navigate('context')">Test /schema/context</button>
+          <button type="button" class="btn-secondary" (click)="navigate('sandbox')">Open SQL Sandbox</button>
+          <button type="button" class="btn-secondary" (click)="loadOverview()">Refresh Readiness</button>
+        </div>
+      </div>
+    }
+
+    <!-- CATALOG -->
+    @if (section === 'catalog') {
+      <header class="page-header">
+        <h1>Semantic Data Dictionary</h1>
+        <p>Live read-only schema introspection, cryptic legacy identifier detection, and plain-English cataloging indexed for semantic lookup.</p>
+      </header>
+
+      <div class="toolbar">
+        <label class="checkbox-label">
+          <input type="checkbox" [(ngModel)]="crypticOnly" (change)="loadCatalog()">
+          Show cryptic names only
+        </label>
+        <button type="button" class="btn-primary" [disabled]="loading" (click)="runDiscovery()">
+          {{ loading ? 'Running...' : 'Run Discovery (Admin)' }}
+        </button>
+        <button type="button" class="btn-secondary" (click)="loadCatalog()">Refresh</button>
+      </div>
+
+      <div tabindex="0" role="region" aria-labelledby="catalog-caption" class="table-wrapper">
+        <table>
+          <caption id="catalog-caption">Cataloged Tables and Columns ({{ catalogEntries.length }})</caption>
+          <thead>
+            <tr>
+              <th>Identifier</th>
+              <th>Type</th>
+              <th>Cryptic Score</th>
+              <th>Plain-English Description</th>
+              <th>Tenant Column</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (item of catalogEntries; track item.entry_id) {
+              <tr>
+                <th>{{ item.column_name ? item.table_name + '.' + item.column_name : item.table_name }}</th>
+                <td data-label="Type">{{ item.object_type }} ({{ item.data_type }})</td>
+                <td data-label="Cryptic Score">
+                  <span class="badge" [class.badge-warn]="item.is_cryptic" [class.badge-ok]="!item.is_cryptic">
+                    {{ item.is_cryptic ? 'CRYPTIC ' : 'CLEAN ' }}{{ item.cryptic_score }}
+                  </span>
+                </td>
+                <td data-label="Description">{{ item.plain_description }}</td>
+                <td data-label="Tenant Column">{{ item.tenant_column || '-' }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    }
+
+    <!-- VERILOOP CONTRACT -->
+    @if (section === 'context') {
+      <header class="page-header">
+        <h1>VeriLoop Contract Exporter (/schema/context)</h1>
+        <p>Returns exact table names, verified columns, FK join paths, enum values, blocked sensitive columns, and required tenant filters before SQL generation.</p>
+      </header>
+
+      <div class="panel">
+        <label for="ctx-question">Natural-language question</label>
+        <textarea id="ctx-question" rows="2" [(ngModel)]="contextQuestion"></textarea>
+        <div class="inline-controls">
+          <div>
+            <label for="ctx-tenant">Tenant Scope</label>
+            <select id="ctx-tenant" [(ngModel)]="contextTenant">
+              <option value="acme_maritime">acme_maritime</option>
+              <option value="globex_logistics">globex_logistics</option>
+              <option value="nimbus_ports">nimbus_ports</option>
+            </select>
+          </div>
+          <button type="button" class="btn-primary" (click)="runContextQuery()">Generate Contract</button>
+        </div>
+
+        @if (presets?.schema_context_questions) {
+          <div class="preset-row">
+            @for (q of presets.schema_context_questions; track q) {
+              <button type="button" class="preset-chip" (click)="runContextQuery(q)">{{ q }}</button>
+            }
+          </div>
+        }
+      </div>
+
+      @if (schemaContext) {
+        <div class="panel">
+          <h2>Resolved Tables ({{ schemaContext.tables.length }})</h2>
+          <p class="muted">Isolation mode: <code>{{ schemaContext.isolation_mode }}</code> | Cache hit: <code>{{ schemaContext.cache_hit }}</code></p>
+          @if (schemaContext.join_paths?.length) {
+            <p class="muted"><strong>FK Join Paths:</strong> {{ schemaContext.join_paths.join(' ; ') }}</p>
+          }
+
+          @for (t of schemaContext.tables; track t.table_name) {
+            <details class="disclosure" open>
+              <summary>{{ t.table_name }} ({{ t.row_count }} rows, score {{ t.relevance_score }})</summary>
+              <div class="disclosure-body">
+                <p>{{ t.description }}</p>
+                @if (t.required_tenant_filter) {
+                  <p><strong>Required filter:</strong> <code>{{ t.required_tenant_filter }}</code></p>
+                }
+                @if (t.blocked_sensitive_columns?.length) {
+                  <p><strong>Blocked sensitive columns:</strong> <code>{{ t.blocked_sensitive_columns.join(', ') }}</code></p>
+                }
+                <div tabindex="0" role="region" [attr.aria-label]="'Columns for ' + t.table_name" class="table-wrapper">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Column</th>
+                        <th>Type</th>
+                        <th>Meaning</th>
+                        <th>Enums</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      @for (c of t.allowed_columns; track c.name) {
+                        <tr>
+                          <th>{{ c.name }}</th>
+                          <td data-label="Type">{{ c.type }}</td>
+                          <td data-label="Meaning">{{ c.meaning }}</td>
+                          <td data-label="Enums">{{ c.enum_values?.length ? c.enum_values.join(', ') : '-' }}</td>
+                        </tr>
+                      }
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </details>
+          }
+
+          <details class="disclosure">
+            <summary>Raw JSON Contract Payload</summary>
+            <div class="disclosure-body">
+              <pre class="code-box">{{ schemaContext | json }}</pre>
+            </div>
+          </details>
+        </div>
+      }
+    }
+
+    <!-- SQL SANDBOX -->
+    @if (section === 'sandbox') {
+      <header class="page-header">
+        <h1>Safe Read-Only SQL Sandbox (sqlglot AST)</h1>
+        <p>Blocks DROP/UPDATE/DELETE/multi-statement payloads and sensitive columns, injects mandatory tenant_id filters and LIMIT, and runs EXPLAIN cost checks.</p>
+      </header>
+
+      <div class="panel">
+        @if (presets?.sandbox_queries) {
+          <div class="preset-row">
+            @for (p of presets.sandbox_queries; track p.label) {
+              <button type="button" class="preset-chip" (click)="applySandboxPreset(p)">{{ p.label }}</button>
+            }
+          </div>
+        }
+        <label for="sbx-sql">SQL Query</label>
+        <textarea id="sbx-sql" rows="4" class="mono-input" [(ngModel)]="sandboxSql"></textarea>
+        <div class="inline-controls">
+          <div>
+            <label for="sbx-tenant">Tenant</label>
+            <select id="sbx-tenant" [(ngModel)]="sandboxTenant">
+              <option value="acme_maritime">acme_maritime</option>
+              <option value="globex_logistics">globex_logistics</option>
+              <option value="nimbus_ports">nimbus_ports</option>
+            </select>
+          </div>
+          <div>
+            <label for="sbx-limit">Max Limit</label>
+            <input id="sbx-limit" type="number" min="1" max="500" [(ngModel)]="sandboxLimit">
+          </div>
+          <button type="button" class="btn-primary" (click)="runSandbox(false)">Validate &amp; Execute</button>
+          <button type="button" class="btn-secondary" (click)="runSandbox(true)">EXPLAIN Only</button>
+        </div>
+      </div>
+
+      @if (sandboxResult) {
+        <div class="panel">
+          <div role="tablist" aria-label="Sandbox output views" class="tablist">
+            <button type="button" role="tab" id="tab-rows" [attr.aria-selected]="sandboxTab === 'rows'" (click)="selectSandboxTab('rows')">Result Rows ({{ sandboxResult.row_count }})</button>
+            <button type="button" role="tab" id="tab-rewritten" [attr.aria-selected]="sandboxTab === 'rewritten'" (click)="selectSandboxTab('rewritten')">AST Rewrite &amp; Guardrails</button>
+            <button type="button" role="tab" id="tab-explain" [attr.aria-selected]="sandboxTab === 'explain'" (click)="selectSandboxTab('explain')">EXPLAIN Plan</button>
+          </div>
+
+          <div role="tabpanel" aria-labelledby="tab-rows" [hidden]="sandboxTab !== 'rows'">
+            <div class="tab-inner">
+              @if (sandboxResult.rows?.length) {
+                <div tabindex="0" role="region" aria-label="SQL sandbox query rows" class="table-wrapper">
+                  <table>
+                    <thead>
+                      <tr>
+                        @for (col of sandboxResult.columns; track col) {
+                          <th>{{ col }}</th>
+                        }
+                      </tr>
+                    </thead>
+                    <tbody>
+                      @for (row of sandboxResult.rows; track $index) {
+                        <tr>
+                          @for (col of sandboxResult.columns; track col) {
+                            <td [attr.data-label]="col">{{ row[col] }}</td>
+                          }
+                        </tr>
+                      }
+                    </tbody>
+                  </table>
+                </div>
+              } @else {
+                <p class="muted">{{ sandboxResult.reason }}</p>
+              }
+            </div>
+          </div>
+
+          <div role="tabpanel" aria-labelledby="tab-rewritten" [hidden]="sandboxTab !== 'rewritten'">
+            <div class="tab-inner">
+              <p><strong>Decision:</strong> <code>{{ sandboxResult.decision }}</code> — {{ sandboxResult.reason }}</p>
+              @if (sandboxResult.transformations?.length) {
+                <ul>
+                  @for (tr of sandboxResult.transformations; track tr) {
+                    <li>{{ tr }}</li>
+                  }
+                </ul>
+              }
+              <pre class="code-box">{{ sandboxResult.rewritten_sql || 'Query blocked before execution.' }}</pre>
+            </div>
+          </div>
+
+          <div role="tabpanel" aria-labelledby="tab-explain" [hidden]="sandboxTab !== 'explain'">
+            <div class="tab-inner">
+              <pre class="code-box">{{ sandboxResult.explain | json }}</pre>
+            </div>
+          </div>
+        </div>
+      }
+    }
+
+    <!-- TENANTS -->
+    @if (section === 'tenants') {
+      <header class="page-header">
+        <h1>Multi-Tenant Isolation Manager</h1>
+        <p>Automates tenant separation via PostgreSQL Row-Level Security (RLS), dedicated schemas, or mandatory AST tenant_id metadata filters.</p>
+      </header>
+
+      <div tabindex="0" role="region" aria-labelledby="tenants-caption" class="table-wrapper">
+        <table>
+          <caption id="tenants-caption">Registered Organizations</caption>
+          <thead>
+            <tr>
+              <th>Tenant ID</th>
+              <th>Name</th>
+              <th>Isolation Mode</th>
+              <th>Schema</th>
+              <th>Ports / Requests</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (t of tenants; track t.tenant_id) {
+              <tr>
+                <th>{{ t.tenant_id }}</th>
+                <td data-label="Name">{{ t.tenant_name }}</td>
+                <td data-label="Isolation Mode"><span class="badge badge-ok">{{ t.isolation_mode }}</span></td>
+                <td data-label="Schema">{{ t.schema_name || 'public (shared)' }}</td>
+                <td data-label="Records">{{ t.port_records }} / {{ t.coastal_requests }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h2>Apply Tenant Policy (Admin)</h2>
+          <label for="t-id">Tenant ID</label>
+          <input id="t-id" type="text" [(ngModel)]="newTenantId">
+          <label for="t-name">Display Name</label>
+          <input id="t-name" type="text" [(ngModel)]="newTenantName">
+          <label for="t-mode">Isolation Mode</label>
+          <select id="t-mode" [(ngModel)]="newTenantMode">
+            <option value="rls">Row-Level Security (rls)</option>
+            <option value="schema">Dedicated Schema (schema)</option>
+            <option value="filter">AST Metadata Filter (filter)</option>
+          </select>
+          <button type="button" class="btn-primary" (click)="applyTenantPolicy()">Apply Policy</button>
+        </div>
+
+        <div class="panel">
+          <h2>Cross-Tenant Leak Verification</h2>
+          <label for="va">Tenant A (Requester)</label>
+          <input id="va" type="text" [(ngModel)]="verifyTenantA">
+          <label for="vb">Tenant B (Target Data)</label>
+          <input id="vb" type="text" [(ngModel)]="verifyTenantB">
+          <button type="button" class="btn-secondary" (click)="verifyIsolation()">Verify Isolation</button>
+          @if (isolationResult) {
+            <pre class="code-box">{{ isolationResult | json }}</pre>
+          }
+        </div>
+      </div>
+    }
+
+    <!-- INDEX HEALTH -->
+    @if (section === 'health') {
+      <header class="page-header">
+        <h1>pgvector &amp; Index Health Monitor</h1>
+        <p>Monitors VACUUM health, dead-tuple bloat, PgBouncer pool saturation, pg_stat_statements slow queries, and tunes HNSW ef_search / IVFFlat probes.</p>
+      </header>
+
+      @if (indexHealth) {
+        <div class="panel">
+          <p class="muted">Backend: <code>{{ indexHealth.backend }}</code> | Active connections: <code>{{ indexHealth.connections.active }}</code> | PgBouncer saturation: <code>{{ indexHealth.pgbouncer.saturation_pct }}%</code></p>
+          @if (indexHealth.note) {
+            <p class="note-box">{{ indexHealth.note }}</p>
+          }
+          <div class="inline-controls">
+            <div>
+              <label for="ef-search">HNSW ef_search</label>
+              <input id="ef-search" type="number" min="16" max="400" [(ngModel)]="tuneEfSearch">
+            </div>
+            <div>
+              <label for="probes">IVFFlat probes</label>
+              <input id="probes" type="number" min="1" max="100" [(ngModel)]="tuneProbes">
+            </div>
+            <button type="button" class="btn-primary" (click)="tuneIndexes()">Apply Tuning (Admin)</button>
+            <button type="button" class="btn-secondary" (click)="loadHealth()">Refresh</button>
+          </div>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="health-caption" class="table-wrapper">
+          <table>
+            <caption id="health-caption">Table &amp; Index Health Metrics</caption>
+            <thead>
+              <tr>
+                <th>Table</th>
+                <th>Live Tuples</th>
+                <th>Dead Tuples</th>
+                <th>Bloat %</th>
+                <th>Seq / Idx Scans</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of indexHealth.tables; track row.table_name) {
+                <tr>
+                  <th>{{ row.table_name }}</th>
+                  <td data-label="Live">{{ row.live_tuples }}</td>
+                  <td data-label="Dead">{{ row.dead_tuples }}</td>
+                  <td data-label="Bloat">{{ row.bloat_pct }}%</td>
+                  <td data-label="Scans">{{ row.seq_scans }} / {{ row.idx_scans }}</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      }
+    }
+
+    <!-- MIGRATIONS -->
+    @if (section === 'migrations') {
+      <header class="page-header">
+        <h1>Zero-Downtime Schema Evolution</h1>
+        <p>Detects blocking ACCESS EXCLUSIVE DDL risks before execution and generates expand/contract migration plans with lock_timeout safeguards.</p>
+      </header>
+
+      <div class="panel">
+        @if (presets?.migrations) {
+          <div class="preset-row">
+            @for (m of presets.migrations; track m.label) {
+              <button type="button" class="preset-chip" (click)="applyMigPreset(m)">{{ m.label }}</button>
+            }
+          </div>
+        }
+        <label for="mig-title">Migration Title</label>
+        <input id="mig-title" type="text" [(ngModel)]="migTitle">
+        <label for="mig-table">Target AI State Table</label>
+        <input id="mig-table" type="text" [(ngModel)]="migTable">
+        <label for="mig-ddl">DDL Statement</label>
+        <textarea id="mig-ddl" rows="3" class="mono-input" [(ngModel)]="migDdl"></textarea>
+        <div class="action-row">
+          <button type="button" class="btn-secondary" (click)="assessMigration()">Assess Lock Risk</button>
+          <button type="button" class="btn-secondary" (click)="executeMigration(true)">Dry Run (Admin)</button>
+          <button type="button" class="btn-primary" (click)="executeMigration(false)">Execute Safe DDL (Admin)</button>
+        </div>
+
+        @if (migAssessment) {
+          <details class="disclosure" open>
+            <summary>Lock Safety Plan ({{ migAssessment.risk_level }})</summary>
+            <div class="disclosure-body">
+              <pre class="code-box">{{ migAssessment | json }}</pre>
+            </div>
+          </details>
+        }
+      </div>
+
+      @if (migHistory.length) {
+        <div tabindex="0" role="region" aria-labelledby="mig-hist-caption" class="table-wrapper">
+          <table>
+            <caption id="mig-hist-caption">Migration History</caption>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Table</th>
+                <th>Risk</th>
+                <th>Status</th>
+                <th>Title</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (h of migHistory; track h.migration_id) {
+                <tr>
+                  <th>{{ h.migration_id }}</th>
+                  <td data-label="Table">{{ h.target_table }}</td>
+                  <td data-label="Risk">{{ h.risk_level }}</td>
+                  <td data-label="Status">{{ h.status }}</td>
+                  <td data-label="Title">{{ h.title }}</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      }
+    }
+
+    <!-- DYNAMIC LLM -->
+    @if (section === 'llm') {
+      <header class="page-header">
+        <h1>Dynamic LLM Auto-Tuner</h1>
+        <p>Probes primary endpoint (<code>10.210.8.154:8080/v1</code>), switches automatically to fallback (Ollama) when offline, adapts context/max_tokens/chunking, and logs every change.</p>
+      </header>
+
+      @if (llmStatus) {
+        <div class="panel">
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">Status</span>
+              <strong class="kpi-value">{{ llmStatus.status }}</strong>
+              <span class="kpi-meta">{{ llmStatus.detected_backend }}</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Active Model</span>
+              <strong class="kpi-value small-val">{{ llmStatus.active_model }}</strong>
+              <span class="kpi-meta">{{ llmStatus.active_base_url }}</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Context / Max Tokens</span>
+              <strong class="kpi-value small-val">{{ llmStatus.context_window }}</strong>
+              <span class="kpi-meta">max_tokens: {{ llmStatus.effective_max_tokens_label }}</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Adaptive Chunking</span>
+              <strong class="kpi-value small-val">{{ llmStatus.chunk_size }} / {{ llmStatus.chunk_overlap }}</strong>
+              <span class="kpi-meta">chunk_size / overlap</span>
+            </div>
+          </div>
+
+          <div class="inline-controls">
+            <div>
+              <label for="token-mode">Token Mode</label>
+              <select id="token-mode" [(ngModel)]="llmTokenMode">
+                <option value="unlimited">unlimited (full model capability)</option>
+                <option value="auto">auto (adapt to context window)</option>
+                <option value="fixed">fixed</option>
+              </select>
+            </div>
+            <button type="button" class="btn-primary" (click)="saveLlmMode()">Apply Mode (Admin)</button>
+            <button type="button" class="btn-secondary" (click)="reprobeLlm()">Re-Probe Now (Admin)</button>
+          </div>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="adapt-caption" class="table-wrapper">
+          <table>
+            <caption id="adapt-caption">Logged Adaptation Changes ({{ llmStatus.adaptations?.length || 0 }})</caption>
+            <thead>
+              <tr>
+                <th>Parameter</th>
+                <th>Previous</th>
+                <th>New</th>
+                <th>Reason</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (a of llmStatus.adaptations; track a.timestamp + a.parameter) {
+                <tr>
+                  <th>{{ a.parameter }}</th>
+                  <td data-label="Previous">{{ a.previous_value }}</td>
+                  <td data-label="New">{{ a.new_value }}</td>
+                  <td data-label="Reason">{{ a.reason }}</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      }
+    }
+
+    <!-- LOGS -->
+    @if (section === 'logs') {
+      <header class="page-header">
+        <h1>Structured JSON Logs</h1>
+        <p>Inspect live events captured in memory, written to JSONL, and optionally forwarded to Logstash and Elasticsearch.</p>
+      </header>
+      <div class="toolbar">
+        <select [(ngModel)]="logPrefix" (change)="loadLogs()">
+          <option value="">All events</option>
+          <option value="llm.">LLM adaptations (llm.*)</option>
+          <option value="sandbox.">SQL sandbox (sandbox.*)</option>
+          <option value="tenant.">Tenant policies (tenant.*)</option>
+          <option value="migration.">Migrations (migration.*)</option>
+          <option value="tuning.">Index tuning (tuning.*)</option>
+          <option value="catalog.">Catalog discovery (catalog.*)</option>
+        </select>
+        <button type="button" class="btn-secondary" (click)="loadLogs()">Refresh</button>
+      </div>
+      <pre class="code-box tall">{{ logs | json }}</pre>
+    }
+
+    <!-- AUTH CONSOLE -->
+    @if (section === 'auth') {
+      <header class="page-header">
+        <h1>Control-Plane Sign In</h1>
+        <p>Admin credentials are required for schema discovery, tenant policy updates, index tuning, DDL execution, and runtime LLM reconfiguration.</p>
+      </header>
+
+      <div class="panel narrow">
+        <form (ngSubmit)="onLogin()" novalidate>
+          <div class="field">
+            <label for="login-email">Email Address</label>
+            <span id="email-hint" class="field-hint">Example: admin&#64;schemapulse.local or demo&#64;schemapulse.local</span>
+            <input
+              type="email"
+              id="login-email"
+              name="email"
+              autocomplete="username"
+              spellcheck="false"
+              enterkeyhint="next"
+              required
+              data-hint="email-hint"
+              data-error="email-error"
+              aria-describedby="email-hint"
+              aria-invalid="false"
+              [(ngModel)]="loginEmail"
+              (blur)="onFieldBlur($event)"
+            >
+            <div id="email-error" class="field-error">Error: Enter a valid email address.</div>
+          </div>
+
+          <div class="field">
+            <label for="current-password">Password</label>
+            <span id="pw-hint" class="field-hint">Paste is supported. Use Show password to verify characters.</span>
+            <div class="pw-row">
+              <input
+                [type]="showPassword ? 'text' : 'password'"
+                id="current-password"
+                name="password"
+                autocomplete="current-password"
+                enterkeyhint="done"
+                required
+                minlength="4"
+                data-hint="pw-hint"
+                data-error="pw-error"
+                aria-describedby="pw-hint"
+                aria-invalid="false"
+                [(ngModel)]="loginPassword"
+                (blur)="onFieldBlur($event)"
+              >
+              <button type="button" class="btn-secondary" (click)="showPassword = !showPassword">
+                {{ showPassword ? 'Hide' : 'Show password' }}
+              </button>
+            </div>
+            <div id="pw-error" class="field-error">Error: Enter your account password (minimum 4 characters).</div>
+          </div>
+
+          @if (loginError) {
+            <div class="banner banner-err" role="alert">{{ loginError }}</div>
+          }
+
+          <button type="submit" class="btn-primary">Sign In</button>
+        </form>
+      </div>
+    }
+  </main>
+</div>
