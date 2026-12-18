@@ -1,0 +1,103 @@
+[project]
+name = "schemapulse"
+version = "0.1.0"
+description = "AI Database Control Plane & Schema Introspection Service: automated semantic cataloging, multi-tenant isolation, pgvector/index health tuning, zero-downtime schema evolution, and AST-guarded read-only SQL sandbox."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Kennny7", email = "kennny7@users.noreply.github.com" }]
+keywords = [
+    "database",
+    "postgres",
+    "pgvector",
+    "yugabytedb",
+    "milvus",
+    "sqlglot",
+    "schema-introspection",
+    "multi-tenant",
+    "rls",
+    "fastapi",
+    "langgraph",
+    "llm",
+    "db-exploration",
+    "postgres-operations",
+    "pgbouncer",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Database",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "python-dotenv>=1.0.1",
+    "httpx>=0.27.2",
+    "structlog>=24.4.0",
+    "rich>=13.9.0",
+    "typer>=0.13.0",
+    "prometheus-client>=0.21.0",
+    "numpy>=1.26.4",
+    "rank-bm25>=0.2.2",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "psycopg[binary,pool]>=3.2.3",
+    "pgvector>=0.3.6",
+    "sqlglot>=25.30.0",
+    "redis>=5.2.0",
+    "minio>=7.2.10",
+    "pymilvus>=2.4.9",
+    "langgraph>=0.2.53",
+    "langchain-core>=0.3.21",
+    "langfuse>=2.53.9,<3.0.0",
+    "pyjwt>=2.10.0",
+    "bcrypt>=4.2.1",
+    "python-multipart>=0.0.17",
+]
+
+[project.scripts]
+schemapulse = "schemapulse.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/Kennny7/SchemaPulse"
+Documentation = "https://github.com/Kennny7/SchemaPulse/tree/main/docs"
+Issues = "https://github.com/Kennny7/SchemaPulse/issues"
+Repository = "https://github.com/Kennny7/SchemaPulse"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/schemapulse"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.4",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.8.2",
+    "pyinstaller>=6.11.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "E501"]
