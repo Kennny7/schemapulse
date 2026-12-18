@@ -1,0 +1,2172 @@
+[
+  {
+    "iso2_cd": "AW",
+    "iso3_cd": "ABW",
+    "ctry_nm": "Aruba",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Oranjestad",
+    "lat_num": 12.5167,
+    "lon_num": -70.0167
+  },
+  {
+    "iso2_cd": "AF",
+    "iso3_cd": "AFG",
+    "ctry_nm": "Afghanistan",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Kabul",
+    "lat_num": 34.5228,
+    "lon_num": 69.1761
+  },
+  {
+    "iso2_cd": "AO",
+    "iso3_cd": "AGO",
+    "ctry_nm": "Angola",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Luanda",
+    "lat_num": -8.81155,
+    "lon_num": 13.242
+  },
+  {
+    "iso2_cd": "AL",
+    "iso3_cd": "ALB",
+    "ctry_nm": "Albania",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Tirane",
+    "lat_num": 41.3317,
+    "lon_num": 19.8172
+  },
+  {
+    "iso2_cd": "AD",
+    "iso3_cd": "AND",
+    "ctry_nm": "Andorra",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Andorra la Vella",
+    "lat_num": 42.5075,
+    "lon_num": 1.5218
+  },
+  {
+    "iso2_cd": "AE",
+    "iso3_cd": "ARE",
+    "ctry_nm": "United Arab Emirates",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Abu Dhabi",
+    "lat_num": 24.4764,
+    "lon_num": 54.3705
+  },
+  {
+    "iso2_cd": "AR",
+    "iso3_cd": "ARG",
+    "ctry_nm": "Argentina",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Buenos Aires",
+    "lat_num": -34.6118,
+    "lon_num": -58.4173
+  },
+  {
+    "iso2_cd": "AM",
+    "iso3_cd": "ARM",
+    "ctry_nm": "Armenia",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Yerevan",
+    "lat_num": 40.1596,
+    "lon_num": 44.509
+  },
+  {
+    "iso2_cd": "AS",
+    "iso3_cd": "ASM",
+    "ctry_nm": "American Samoa",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Pago Pago",
+    "lat_num": -14.2846,
+    "lon_num": -170.691
+  },
+  {
+    "iso2_cd": "AG",
+    "iso3_cd": "ATG",
+    "ctry_nm": "Antigua and Barbuda",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Saint John's",
+    "lat_num": 17.1175,
+    "lon_num": -61.8456
+  },
+  {
+    "iso2_cd": "AU",
+    "iso3_cd": "AUS",
+    "ctry_nm": "Australia",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Canberra",
+    "lat_num": -35.282,
+    "lon_num": 149.129
+  },
+  {
+    "iso2_cd": "AT",
+    "iso3_cd": "AUT",
+    "ctry_nm": "Austria",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Vienna",
+    "lat_num": 48.2201,
+    "lon_num": 16.3798
+  },
+  {
+    "iso2_cd": "AZ",
+    "iso3_cd": "AZE",
+    "ctry_nm": "Azerbaijan",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Baku",
+    "lat_num": 40.3834,
+    "lon_num": 49.8932
+  },
+  {
+    "iso2_cd": "BI",
+    "iso3_cd": "BDI",
+    "ctry_nm": "Burundi",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Bujumbura",
+    "lat_num": -3.3784,
+    "lon_num": 29.3639
+  },
+  {
+    "iso2_cd": "BE",
+    "iso3_cd": "BEL",
+    "ctry_nm": "Belgium",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Brussels",
+    "lat_num": 50.8371,
+    "lon_num": 4.36761
+  },
+  {
+    "iso2_cd": "BJ",
+    "iso3_cd": "BEN",
+    "ctry_nm": "Benin",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Porto-Novo",
+    "lat_num": 6.4779,
+    "lon_num": 2.6323
+  },
+  {
+    "iso2_cd": "BF",
+    "iso3_cd": "BFA",
+    "ctry_nm": "Burkina Faso",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Ouagadougou",
+    "lat_num": 12.3605,
+    "lon_num": -1.53395
+  },
+  {
+    "iso2_cd": "BD",
+    "iso3_cd": "BGD",
+    "ctry_nm": "Bangladesh",
+    "rgn_nm": "South Asia",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Dhaka",
+    "lat_num": 23.7055,
+    "lon_num": 90.4113
+  },
+  {
+    "iso2_cd": "BG",
+    "iso3_cd": "BGR",
+    "ctry_nm": "Bulgaria",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Sofia",
+    "lat_num": 42.7105,
+    "lon_num": 23.3238
+  },
+  {
+    "iso2_cd": "BH",
+    "iso3_cd": "BHR",
+    "ctry_nm": "Bahrain",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Manama",
+    "lat_num": 26.1921,
+    "lon_num": 50.5354
+  },
+  {
+    "iso2_cd": "BS",
+    "iso3_cd": "BHS",
+    "ctry_nm": "Bahamas, The",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Nassau",
+    "lat_num": 25.0661,
+    "lon_num": -77.339
+  },
+  {
+    "iso2_cd": "BA",
+    "iso3_cd": "BIH",
+    "ctry_nm": "Bosnia and Herzegovina",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Sarajevo",
+    "lat_num": 43.8607,
+    "lon_num": 18.4214
+  },
+  {
+    "iso2_cd": "BY",
+    "iso3_cd": "BLR",
+    "ctry_nm": "Belarus",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Minsk",
+    "lat_num": 53.9678,
+    "lon_num": 27.5766
+  },
+  {
+    "iso2_cd": "BZ",
+    "iso3_cd": "BLZ",
+    "ctry_nm": "Belize",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Belmopan",
+    "lat_num": 17.2534,
+    "lon_num": -88.7713
+  },
+  {
+    "iso2_cd": "BM",
+    "iso3_cd": "BMU",
+    "ctry_nm": "Bermuda",
+    "rgn_nm": "North America",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Hamilton",
+    "lat_num": 32.3293,
+    "lon_num": -64.706
+  },
+  {
+    "iso2_cd": "BO",
+    "iso3_cd": "BOL",
+    "ctry_nm": "Bolivia",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "La Paz",
+    "lat_num": -13.9908,
+    "lon_num": -66.1936
+  },
+  {
+    "iso2_cd": "BR",
+    "iso3_cd": "BRA",
+    "ctry_nm": "Brazil",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Brasilia",
+    "lat_num": -15.7801,
+    "lon_num": -47.9292
+  },
+  {
+    "iso2_cd": "BB",
+    "iso3_cd": "BRB",
+    "ctry_nm": "Barbados",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Bridgetown",
+    "lat_num": 13.0935,
+    "lon_num": -59.6105
+  },
+  {
+    "iso2_cd": "BN",
+    "iso3_cd": "BRN",
+    "ctry_nm": "Brunei Darussalam",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Bandar Seri Begawan",
+    "lat_num": 4.94199,
+    "lon_num": 114.946
+  },
+  {
+    "iso2_cd": "BT",
+    "iso3_cd": "BTN",
+    "ctry_nm": "Bhutan",
+    "rgn_nm": "South Asia",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Thimphu",
+    "lat_num": 27.5768,
+    "lon_num": 89.6177
+  },
+  {
+    "iso2_cd": "BW",
+    "iso3_cd": "BWA",
+    "ctry_nm": "Botswana",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Gaborone",
+    "lat_num": -24.6544,
+    "lon_num": 25.9201
+  },
+  {
+    "iso2_cd": "CF",
+    "iso3_cd": "CAF",
+    "ctry_nm": "Central African Republic",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Bangui",
+    "lat_num": 5.63056,
+    "lon_num": 21.6407
+  },
+  {
+    "iso2_cd": "CA",
+    "iso3_cd": "CAN",
+    "ctry_nm": "Canada",
+    "rgn_nm": "North America",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Ottawa",
+    "lat_num": 45.4215,
+    "lon_num": -75.6919
+  },
+  {
+    "iso2_cd": "CH",
+    "iso3_cd": "CHE",
+    "ctry_nm": "Switzerland",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Bern",
+    "lat_num": 46.948,
+    "lon_num": 7.44821
+  },
+  {
+    "iso2_cd": "JG",
+    "iso3_cd": "CHI",
+    "ctry_nm": "Channel Islands",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "",
+    "lat_num": null,
+    "lon_num": null
+  },
+  {
+    "iso2_cd": "CL",
+    "iso3_cd": "CHL",
+    "ctry_nm": "Chile",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Santiago",
+    "lat_num": -33.475,
+    "lon_num": -70.6475
+  },
+  {
+    "iso2_cd": "CN",
+    "iso3_cd": "CHN",
+    "ctry_nm": "China",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Beijing",
+    "lat_num": 40.0495,
+    "lon_num": 116.286
+  },
+  {
+    "iso2_cd": "CI",
+    "iso3_cd": "CIV",
+    "ctry_nm": "Cote d'Ivoire",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Yamoussoukro",
+    "lat_num": 5.332,
+    "lon_num": -4.0305
+  },
+  {
+    "iso2_cd": "CM",
+    "iso3_cd": "CMR",
+    "ctry_nm": "Cameroon",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Yaounde",
+    "lat_num": 3.8721,
+    "lon_num": 11.5174
+  },
+  {
+    "iso2_cd": "CD",
+    "iso3_cd": "COD",
+    "ctry_nm": "Congo, Dem. Rep.",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Kinshasa",
+    "lat_num": -4.325,
+    "lon_num": 15.3222
+  },
+  {
+    "iso2_cd": "CG",
+    "iso3_cd": "COG",
+    "ctry_nm": "Congo, Rep.",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Brazzaville",
+    "lat_num": -4.2767,
+    "lon_num": 15.2662
+  },
+  {
+    "iso2_cd": "CO",
+    "iso3_cd": "COL",
+    "ctry_nm": "Colombia",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Bogota",
+    "lat_num": 4.60987,
+    "lon_num": -74.082
+  },
+  {
+    "iso2_cd": "KM",
+    "iso3_cd": "COM",
+    "ctry_nm": "Comoros",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Moroni",
+    "lat_num": -11.6986,
+    "lon_num": 43.2418
+  },
+  {
+    "iso2_cd": "CV",
+    "iso3_cd": "CPV",
+    "ctry_nm": "Cabo Verde",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Praia",
+    "lat_num": 14.9218,
+    "lon_num": -23.5087
+  },
+  {
+    "iso2_cd": "CR",
+    "iso3_cd": "CRI",
+    "ctry_nm": "Costa Rica",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "San Jose",
+    "lat_num": 9.63701,
+    "lon_num": -84.0089
+  },
+  {
+    "iso2_cd": "CU",
+    "iso3_cd": "CUB",
+    "ctry_nm": "Cuba",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Havana",
+    "lat_num": 23.1333,
+    "lon_num": -82.3667
+  },
+  {
+    "iso2_cd": "CW",
+    "iso3_cd": "CUW",
+    "ctry_nm": "Curacao",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Willemstad",
+    "lat_num": null,
+    "lon_num": null
+  },
+  {
+    "iso2_cd": "KY",
+    "iso3_cd": "CYM",
+    "ctry_nm": "Cayman Islands",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "George Town",
+    "lat_num": 19.3022,
+    "lon_num": -81.3857
+  },
+  {
+    "iso2_cd": "CY",
+    "iso3_cd": "CYP",
+    "ctry_nm": "Cyprus",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Nicosia",
+    "lat_num": 35.1676,
+    "lon_num": 33.3736
+  },
+  {
+    "iso2_cd": "CZ",
+    "iso3_cd": "CZE",
+    "ctry_nm": "Czechia",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Prague",
+    "lat_num": 50.0878,
+    "lon_num": 14.4205
+  },
+  {
+    "iso2_cd": "DE",
+    "iso3_cd": "DEU",
+    "ctry_nm": "Germany",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Berlin",
+    "lat_num": 52.5235,
+    "lon_num": 13.4115
+  },
+  {
+    "iso2_cd": "DJ",
+    "iso3_cd": "DJI",
+    "ctry_nm": "Djibouti",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Djibouti",
+    "lat_num": 11.5806,
+    "lon_num": 43.1425
+  },
+  {
+    "iso2_cd": "DM",
+    "iso3_cd": "DMA",
+    "ctry_nm": "Dominica",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Roseau",
+    "lat_num": 15.2976,
+    "lon_num": -61.39
+  },
+  {
+    "iso2_cd": "DK",
+    "iso3_cd": "DNK",
+    "ctry_nm": "Denmark",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Copenhagen",
+    "lat_num": 55.6763,
+    "lon_num": 12.5681
+  },
+  {
+    "iso2_cd": "DO",
+    "iso3_cd": "DOM",
+    "ctry_nm": "Dominican Republic",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Santo Domingo",
+    "lat_num": 18.479,
+    "lon_num": -69.8908
+  },
+  {
+    "iso2_cd": "DZ",
+    "iso3_cd": "DZA",
+    "ctry_nm": "Algeria",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Algiers",
+    "lat_num": 36.7397,
+    "lon_num": 3.05097
+  },
+  {
+    "iso2_cd": "EC",
+    "iso3_cd": "ECU",
+    "ctry_nm": "Ecuador",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Quito",
+    "lat_num": -0.229498,
+    "lon_num": -78.5243
+  },
+  {
+    "iso2_cd": "EG",
+    "iso3_cd": "EGY",
+    "ctry_nm": "Egypt, Arab Rep.",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Cairo",
+    "lat_num": 30.0982,
+    "lon_num": 31.2461
+  },
+  {
+    "iso2_cd": "ER",
+    "iso3_cd": "ERI",
+    "ctry_nm": "Eritrea",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Asmara",
+    "lat_num": 15.3315,
+    "lon_num": 38.9183
+  },
+  {
+    "iso2_cd": "ES",
+    "iso3_cd": "ESP",
+    "ctry_nm": "Spain",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Madrid",
+    "lat_num": 40.4167,
+    "lon_num": -3.70327
+  },
+  {
+    "iso2_cd": "EE",
+    "iso3_cd": "EST",
+    "ctry_nm": "Estonia",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Tallinn",
+    "lat_num": 59.4392,
+    "lon_num": 24.7586
+  },
+  {
+    "iso2_cd": "ET",
+    "iso3_cd": "ETH",
+    "ctry_nm": "Ethiopia",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Addis Ababa",
+    "lat_num": 9.02274,
+    "lon_num": 38.7468
+  },
+  {
+    "iso2_cd": "FI",
+    "iso3_cd": "FIN",
+    "ctry_nm": "Finland",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Helsinki",
+    "lat_num": 60.1608,
+    "lon_num": 24.9525
+  },
+  {
+    "iso2_cd": "FJ",
+    "iso3_cd": "FJI",
+    "ctry_nm": "Fiji",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Suva",
+    "lat_num": -18.1149,
+    "lon_num": 178.399
+  },
+  {
+    "iso2_cd": "FR",
+    "iso3_cd": "FRA",
+    "ctry_nm": "France",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Paris",
+    "lat_num": 48.8566,
+    "lon_num": 2.35097
+  },
+  {
+    "iso2_cd": "FO",
+    "iso3_cd": "FRO",
+    "ctry_nm": "Faroe Islands",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Torshavn",
+    "lat_num": 61.8926,
+    "lon_num": -6.91181
+  },
+  {
+    "iso2_cd": "FM",
+    "iso3_cd": "FSM",
+    "ctry_nm": "Micronesia, Fed. Sts.",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Palikir",
+    "lat_num": 6.91771,
+    "lon_num": 158.185
+  },
+  {
+    "iso2_cd": "GA",
+    "iso3_cd": "GAB",
+    "ctry_nm": "Gabon",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Libreville",
+    "lat_num": 0.38832,
+    "lon_num": 9.45162
+  },
+  {
+    "iso2_cd": "GB",
+    "iso3_cd": "GBR",
+    "ctry_nm": "United Kingdom",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "London",
+    "lat_num": 51.5002,
+    "lon_num": -0.126236
+  },
+  {
+    "iso2_cd": "GE",
+    "iso3_cd": "GEO",
+    "ctry_nm": "Georgia",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Tbilisi",
+    "lat_num": 41.71,
+    "lon_num": 44.793
+  },
+  {
+    "iso2_cd": "GH",
+    "iso3_cd": "GHA",
+    "ctry_nm": "Ghana",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Accra",
+    "lat_num": 5.57045,
+    "lon_num": -0.20795
+  },
+  {
+    "iso2_cd": "GI",
+    "iso3_cd": "GIB",
+    "ctry_nm": "Gibraltar",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "",
+    "lat_num": null,
+    "lon_num": null
+  },
+  {
+    "iso2_cd": "GN",
+    "iso3_cd": "GIN",
+    "ctry_nm": "Guinea",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Conakry",
+    "lat_num": 9.51667,
+    "lon_num": -13.7
+  },
+  {
+    "iso2_cd": "GM",
+    "iso3_cd": "GMB",
+    "ctry_nm": "Gambia, The",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Banjul",
+    "lat_num": 13.4495,
+    "lon_num": -16.5885
+  },
+  {
+    "iso2_cd": "GW",
+    "iso3_cd": "GNB",
+    "ctry_nm": "Guinea-Bissau",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Bissau",
+    "lat_num": 11.8037,
+    "lon_num": -15.1804
+  },
+  {
+    "iso2_cd": "GQ",
+    "iso3_cd": "GNQ",
+    "ctry_nm": "Equatorial Guinea",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Malabo",
+    "lat_num": 3.7523,
+    "lon_num": 8.7741
+  },
+  {
+    "iso2_cd": "GR",
+    "iso3_cd": "GRC",
+    "ctry_nm": "Greece",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Athens",
+    "lat_num": 37.9792,
+    "lon_num": 23.7166
+  },
+  {
+    "iso2_cd": "GD",
+    "iso3_cd": "GRD",
+    "ctry_nm": "Grenada",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Saint George's",
+    "lat_num": 12.0653,
+    "lon_num": -61.7449
+  },
+  {
+    "iso2_cd": "GL",
+    "iso3_cd": "GRL",
+    "ctry_nm": "Greenland",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Nuuk",
+    "lat_num": 64.1836,
+    "lon_num": -51.7214
+  },
+  {
+    "iso2_cd": "GT",
+    "iso3_cd": "GTM",
+    "ctry_nm": "Guatemala",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Guatemala City",
+    "lat_num": 14.6248,
+    "lon_num": -90.5328
+  },
+  {
+    "iso2_cd": "GU",
+    "iso3_cd": "GUM",
+    "ctry_nm": "Guam",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Agana",
+    "lat_num": 13.4443,
+    "lon_num": 144.794
+  },
+  {
+    "iso2_cd": "GY",
+    "iso3_cd": "GUY",
+    "ctry_nm": "Guyana",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Georgetown",
+    "lat_num": 6.80461,
+    "lon_num": -58.1548
+  },
+  {
+    "iso2_cd": "HK",
+    "iso3_cd": "HKG",
+    "ctry_nm": "Hong Kong SAR, China",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "",
+    "lat_num": 22.3964,
+    "lon_num": 114.109
+  },
+  {
+    "iso2_cd": "HN",
+    "iso3_cd": "HND",
+    "ctry_nm": "Honduras",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Tegucigalpa",
+    "lat_num": 15.1333,
+    "lon_num": -87.4667
+  },
+  {
+    "iso2_cd": "HR",
+    "iso3_cd": "HRV",
+    "ctry_nm": "Croatia",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Zagreb",
+    "lat_num": 45.8069,
+    "lon_num": 15.9614
+  },
+  {
+    "iso2_cd": "HT",
+    "iso3_cd": "HTI",
+    "ctry_nm": "Haiti",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Port-au-Prince",
+    "lat_num": 18.5392,
+    "lon_num": -72.3288
+  },
+  {
+    "iso2_cd": "HU",
+    "iso3_cd": "HUN",
+    "ctry_nm": "Hungary",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Budapest",
+    "lat_num": 47.4984,
+    "lon_num": 19.0408
+  },
+  {
+    "iso2_cd": "ID",
+    "iso3_cd": "IDN",
+    "ctry_nm": "Indonesia",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Jakarta",
+    "lat_num": -6.19752,
+    "lon_num": 106.83
+  },
+  {
+    "iso2_cd": "IM",
+    "iso3_cd": "IMN",
+    "ctry_nm": "Isle of Man",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Douglas",
+    "lat_num": 54.1509,
+    "lon_num": -4.47928
+  },
+  {
+    "iso2_cd": "IN",
+    "iso3_cd": "IND",
+    "ctry_nm": "India",
+    "rgn_nm": "South Asia",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "New Delhi",
+    "lat_num": 28.6353,
+    "lon_num": 77.225
+  },
+  {
+    "iso2_cd": "IE",
+    "iso3_cd": "IRL",
+    "ctry_nm": "Ireland",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Dublin",
+    "lat_num": 53.3441,
+    "lon_num": -6.26749
+  },
+  {
+    "iso2_cd": "IR",
+    "iso3_cd": "IRN",
+    "ctry_nm": "Iran, Islamic Rep.",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Tehran",
+    "lat_num": 35.6878,
+    "lon_num": 51.4447
+  },
+  {
+    "iso2_cd": "IQ",
+    "iso3_cd": "IRQ",
+    "ctry_nm": "Iraq",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Baghdad",
+    "lat_num": 33.3302,
+    "lon_num": 44.394
+  },
+  {
+    "iso2_cd": "IS",
+    "iso3_cd": "ISL",
+    "ctry_nm": "Iceland",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Reykjavik",
+    "lat_num": 64.1353,
+    "lon_num": -21.8952
+  },
+  {
+    "iso2_cd": "IL",
+    "iso3_cd": "ISR",
+    "ctry_nm": "Israel",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "",
+    "lat_num": 31.7717,
+    "lon_num": 35.2035
+  },
+  {
+    "iso2_cd": "IT",
+    "iso3_cd": "ITA",
+    "ctry_nm": "Italy",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Rome",
+    "lat_num": 41.8955,
+    "lon_num": 12.4823
+  },
+  {
+    "iso2_cd": "JM",
+    "iso3_cd": "JAM",
+    "ctry_nm": "Jamaica",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Kingston",
+    "lat_num": 17.9927,
+    "lon_num": -76.792
+  },
+  {
+    "iso2_cd": "JO",
+    "iso3_cd": "JOR",
+    "ctry_nm": "Jordan",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Amman",
+    "lat_num": 31.9497,
+    "lon_num": 35.9263
+  },
+  {
+    "iso2_cd": "JP",
+    "iso3_cd": "JPN",
+    "ctry_nm": "Japan",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Tokyo",
+    "lat_num": 35.67,
+    "lon_num": 139.77
+  },
+  {
+    "iso2_cd": "KZ",
+    "iso3_cd": "KAZ",
+    "ctry_nm": "Kazakhstan",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Astana",
+    "lat_num": 51.1879,
+    "lon_num": 71.4382
+  },
+  {
+    "iso2_cd": "KE",
+    "iso3_cd": "KEN",
+    "ctry_nm": "Kenya",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Nairobi",
+    "lat_num": -1.27975,
+    "lon_num": 36.8126
+  },
+  {
+    "iso2_cd": "KG",
+    "iso3_cd": "KGZ",
+    "ctry_nm": "Kyrgyz Republic",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Bishkek",
+    "lat_num": 42.8851,
+    "lon_num": 74.6057
+  },
+  {
+    "iso2_cd": "KH",
+    "iso3_cd": "KHM",
+    "ctry_nm": "Cambodia",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Phnom Penh",
+    "lat_num": 11.5556,
+    "lon_num": 104.874
+  },
+  {
+    "iso2_cd": "KI",
+    "iso3_cd": "KIR",
+    "ctry_nm": "Kiribati",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Tarawa",
+    "lat_num": 1.32905,
+    "lon_num": 172.979
+  },
+  {
+    "iso2_cd": "KN",
+    "iso3_cd": "KNA",
+    "ctry_nm": "St. Kitts and Nevis",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Basseterre",
+    "lat_num": 17.3,
+    "lon_num": -62.7309
+  },
+  {
+    "iso2_cd": "KR",
+    "iso3_cd": "KOR",
+    "ctry_nm": "Korea, Rep.",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Seoul",
+    "lat_num": 37.5323,
+    "lon_num": 126.957
+  },
+  {
+    "iso2_cd": "KW",
+    "iso3_cd": "KWT",
+    "ctry_nm": "Kuwait",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Kuwait City",
+    "lat_num": 29.3721,
+    "lon_num": 47.9824
+  },
+  {
+    "iso2_cd": "LA",
+    "iso3_cd": "LAO",
+    "ctry_nm": "Lao PDR",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Vientiane",
+    "lat_num": 18.5826,
+    "lon_num": 102.177
+  },
+  {
+    "iso2_cd": "LB",
+    "iso3_cd": "LBN",
+    "ctry_nm": "Lebanon",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Beirut",
+    "lat_num": 33.8872,
+    "lon_num": 35.5134
+  },
+  {
+    "iso2_cd": "LR",
+    "iso3_cd": "LBR",
+    "ctry_nm": "Liberia",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Monrovia",
+    "lat_num": 6.30039,
+    "lon_num": -10.7957
+  },
+  {
+    "iso2_cd": "LY",
+    "iso3_cd": "LBY",
+    "ctry_nm": "Libya",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Tripoli",
+    "lat_num": 32.8578,
+    "lon_num": 13.1072
+  },
+  {
+    "iso2_cd": "LC",
+    "iso3_cd": "LCA",
+    "ctry_nm": "St. Lucia",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Castries",
+    "lat_num": 14.0,
+    "lon_num": -60.9832
+  },
+  {
+    "iso2_cd": "LI",
+    "iso3_cd": "LIE",
+    "ctry_nm": "Liechtenstein",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Vaduz",
+    "lat_num": 47.1411,
+    "lon_num": 9.52148
+  },
+  {
+    "iso2_cd": "LK",
+    "iso3_cd": "LKA",
+    "ctry_nm": "Sri Lanka",
+    "rgn_nm": "South Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Colombo",
+    "lat_num": 6.92148,
+    "lon_num": 79.8528
+  },
+  {
+    "iso2_cd": "LS",
+    "iso3_cd": "LSO",
+    "ctry_nm": "Lesotho",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Maseru",
+    "lat_num": -29.5208,
+    "lon_num": 27.7167
+  },
+  {
+    "iso2_cd": "LT",
+    "iso3_cd": "LTU",
+    "ctry_nm": "Lithuania",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Vilnius",
+    "lat_num": 54.6896,
+    "lon_num": 25.2799
+  },
+  {
+    "iso2_cd": "LU",
+    "iso3_cd": "LUX",
+    "ctry_nm": "Luxembourg",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Luxembourg",
+    "lat_num": 49.61,
+    "lon_num": 6.1296
+  },
+  {
+    "iso2_cd": "LV",
+    "iso3_cd": "LVA",
+    "ctry_nm": "Latvia",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Riga",
+    "lat_num": 56.9465,
+    "lon_num": 24.1048
+  },
+  {
+    "iso2_cd": "MO",
+    "iso3_cd": "MAC",
+    "ctry_nm": "Macao SAR, China",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "",
+    "lat_num": 22.1667,
+    "lon_num": 113.55
+  },
+  {
+    "iso2_cd": "MF",
+    "iso3_cd": "MAF",
+    "ctry_nm": "St. Martin (French part)",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Marigot",
+    "lat_num": null,
+    "lon_num": null
+  },
+  {
+    "iso2_cd": "MA",
+    "iso3_cd": "MAR",
+    "ctry_nm": "Morocco",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Rabat",
+    "lat_num": 33.9905,
+    "lon_num": -6.8704
+  },
+  {
+    "iso2_cd": "MC",
+    "iso3_cd": "MCO",
+    "ctry_nm": "Monaco",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Monaco",
+    "lat_num": 43.7325,
+    "lon_num": 7.41891
+  },
+  {
+    "iso2_cd": "MD",
+    "iso3_cd": "MDA",
+    "ctry_nm": "Moldova",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Chisinau",
+    "lat_num": 47.0167,
+    "lon_num": 28.8497
+  },
+  {
+    "iso2_cd": "MG",
+    "iso3_cd": "MDG",
+    "ctry_nm": "Madagascar",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Antananarivo",
+    "lat_num": -20.4667,
+    "lon_num": 45.7167
+  },
+  {
+    "iso2_cd": "MV",
+    "iso3_cd": "MDV",
+    "ctry_nm": "Maldives",
+    "rgn_nm": "South Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Male",
+    "lat_num": 4.1742,
+    "lon_num": 73.5109
+  },
+  {
+    "iso2_cd": "MX",
+    "iso3_cd": "MEX",
+    "ctry_nm": "Mexico",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Mexico City",
+    "lat_num": 19.427,
+    "lon_num": -99.1276
+  },
+  {
+    "iso2_cd": "MH",
+    "iso3_cd": "MHL",
+    "ctry_nm": "Marshall Islands",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Majuro",
+    "lat_num": 7.11046,
+    "lon_num": 171.135
+  },
+  {
+    "iso2_cd": "MK",
+    "iso3_cd": "MKD",
+    "ctry_nm": "North Macedonia",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Skopje",
+    "lat_num": 42.0024,
+    "lon_num": 21.4361
+  },
+  {
+    "iso2_cd": "ML",
+    "iso3_cd": "MLI",
+    "ctry_nm": "Mali",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Bamako",
+    "lat_num": 13.5667,
+    "lon_num": -7.50034
+  },
+  {
+    "iso2_cd": "MT",
+    "iso3_cd": "MLT",
+    "ctry_nm": "Malta",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Valletta",
+    "lat_num": 35.9042,
+    "lon_num": 14.5189
+  },
+  {
+    "iso2_cd": "MM",
+    "iso3_cd": "MMR",
+    "ctry_nm": "Myanmar",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Naypyidaw",
+    "lat_num": 21.914,
+    "lon_num": 95.9562
+  },
+  {
+    "iso2_cd": "ME",
+    "iso3_cd": "MNE",
+    "ctry_nm": "Montenegro",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Podgorica",
+    "lat_num": 42.4602,
+    "lon_num": 19.2595
+  },
+  {
+    "iso2_cd": "MN",
+    "iso3_cd": "MNG",
+    "ctry_nm": "Mongolia",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Ulaanbaatar",
+    "lat_num": 47.9129,
+    "lon_num": 106.937
+  },
+  {
+    "iso2_cd": "MP",
+    "iso3_cd": "MNP",
+    "ctry_nm": "Northern Mariana Islands",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Saipan",
+    "lat_num": 15.1935,
+    "lon_num": 145.765
+  },
+  {
+    "iso2_cd": "MZ",
+    "iso3_cd": "MOZ",
+    "ctry_nm": "Mozambique",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Maputo",
+    "lat_num": -25.9664,
+    "lon_num": 32.5713
+  },
+  {
+    "iso2_cd": "MR",
+    "iso3_cd": "MRT",
+    "ctry_nm": "Mauritania",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Nouakchott",
+    "lat_num": 18.2367,
+    "lon_num": -15.9824
+  },
+  {
+    "iso2_cd": "MU",
+    "iso3_cd": "MUS",
+    "ctry_nm": "Mauritius",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Port Louis",
+    "lat_num": -20.1605,
+    "lon_num": 57.4977
+  },
+  {
+    "iso2_cd": "MW",
+    "iso3_cd": "MWI",
+    "ctry_nm": "Malawi",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Lilongwe",
+    "lat_num": -13.9899,
+    "lon_num": 33.7703
+  },
+  {
+    "iso2_cd": "MY",
+    "iso3_cd": "MYS",
+    "ctry_nm": "Malaysia",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Kuala Lumpur",
+    "lat_num": 3.12433,
+    "lon_num": 101.684
+  },
+  {
+    "iso2_cd": "NA",
+    "iso3_cd": "NAM",
+    "ctry_nm": "Namibia",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Windhoek",
+    "lat_num": -22.5648,
+    "lon_num": 17.0931
+  },
+  {
+    "iso2_cd": "NC",
+    "iso3_cd": "NCL",
+    "ctry_nm": "New Caledonia",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Noum'ea",
+    "lat_num": -22.2677,
+    "lon_num": 166.464
+  },
+  {
+    "iso2_cd": "NE",
+    "iso3_cd": "NER",
+    "ctry_nm": "Niger",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Niamey",
+    "lat_num": 13.514,
+    "lon_num": 2.1073
+  },
+  {
+    "iso2_cd": "NG",
+    "iso3_cd": "NGA",
+    "ctry_nm": "Nigeria",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Abuja",
+    "lat_num": 9.05804,
+    "lon_num": 7.48906
+  },
+  {
+    "iso2_cd": "NI",
+    "iso3_cd": "NIC",
+    "ctry_nm": "Nicaragua",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Managua",
+    "lat_num": 12.1475,
+    "lon_num": -86.2734
+  },
+  {
+    "iso2_cd": "NL",
+    "iso3_cd": "NLD",
+    "ctry_nm": "Netherlands",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Amsterdam",
+    "lat_num": 52.3738,
+    "lon_num": 4.89095
+  },
+  {
+    "iso2_cd": "NO",
+    "iso3_cd": "NOR",
+    "ctry_nm": "Norway",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Oslo",
+    "lat_num": 59.9138,
+    "lon_num": 10.7387
+  },
+  {
+    "iso2_cd": "NP",
+    "iso3_cd": "NPL",
+    "ctry_nm": "Nepal",
+    "rgn_nm": "South Asia",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Kathmandu",
+    "lat_num": 27.6939,
+    "lon_num": 85.3157
+  },
+  {
+    "iso2_cd": "NR",
+    "iso3_cd": "NRU",
+    "ctry_nm": "Naoero",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Yaren District",
+    "lat_num": -0.5477,
+    "lon_num": 166.920867
+  },
+  {
+    "iso2_cd": "NZ",
+    "iso3_cd": "NZL",
+    "ctry_nm": "New Zealand",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Wellington",
+    "lat_num": -41.2865,
+    "lon_num": 174.776
+  },
+  {
+    "iso2_cd": "OM",
+    "iso3_cd": "OMN",
+    "ctry_nm": "Oman",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Muscat",
+    "lat_num": 23.6105,
+    "lon_num": 58.5874
+  },
+  {
+    "iso2_cd": "PK",
+    "iso3_cd": "PAK",
+    "ctry_nm": "Pakistan",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Islamabad",
+    "lat_num": 30.5167,
+    "lon_num": 72.8
+  },
+  {
+    "iso2_cd": "PA",
+    "iso3_cd": "PAN",
+    "ctry_nm": "Panama",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Panama City",
+    "lat_num": 8.99427,
+    "lon_num": -79.5188
+  },
+  {
+    "iso2_cd": "PE",
+    "iso3_cd": "PER",
+    "ctry_nm": "Peru",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Lima",
+    "lat_num": -12.0931,
+    "lon_num": -77.0465
+  },
+  {
+    "iso2_cd": "PH",
+    "iso3_cd": "PHL",
+    "ctry_nm": "Philippines",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Manila",
+    "lat_num": 14.5515,
+    "lon_num": 121.035
+  },
+  {
+    "iso2_cd": "PW",
+    "iso3_cd": "PLW",
+    "ctry_nm": "Palau",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Koror",
+    "lat_num": 7.34194,
+    "lon_num": 134.479
+  },
+  {
+    "iso2_cd": "PG",
+    "iso3_cd": "PNG",
+    "ctry_nm": "Papua New Guinea",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Port Moresby",
+    "lat_num": -9.47357,
+    "lon_num": 147.194
+  },
+  {
+    "iso2_cd": "PL",
+    "iso3_cd": "POL",
+    "ctry_nm": "Poland",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Warsaw",
+    "lat_num": 52.26,
+    "lon_num": 21.02
+  },
+  {
+    "iso2_cd": "PR",
+    "iso3_cd": "PRI",
+    "ctry_nm": "Puerto Rico (US)",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "San Juan",
+    "lat_num": 18.23,
+    "lon_num": -66.0
+  },
+  {
+    "iso2_cd": "KP",
+    "iso3_cd": "PRK",
+    "ctry_nm": "Korea, Dem. People's Rep.",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Pyongyang",
+    "lat_num": 39.0319,
+    "lon_num": 125.754
+  },
+  {
+    "iso2_cd": "PT",
+    "iso3_cd": "PRT",
+    "ctry_nm": "Portugal",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Lisbon",
+    "lat_num": 38.7072,
+    "lon_num": -9.13552
+  },
+  {
+    "iso2_cd": "PY",
+    "iso3_cd": "PRY",
+    "ctry_nm": "Paraguay",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Asuncion",
+    "lat_num": -25.3005,
+    "lon_num": -57.6362
+  },
+  {
+    "iso2_cd": "PS",
+    "iso3_cd": "PSE",
+    "ctry_nm": "West Bank and Gaza",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "",
+    "lat_num": null,
+    "lon_num": null
+  },
+  {
+    "iso2_cd": "PF",
+    "iso3_cd": "PYF",
+    "ctry_nm": "French Polynesia",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Papeete",
+    "lat_num": -17.535,
+    "lon_num": -149.57
+  },
+  {
+    "iso2_cd": "QA",
+    "iso3_cd": "QAT",
+    "ctry_nm": "Qatar",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Doha",
+    "lat_num": 25.2948,
+    "lon_num": 51.5082
+  },
+  {
+    "iso2_cd": "RO",
+    "iso3_cd": "ROU",
+    "ctry_nm": "Romania",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Bucharest",
+    "lat_num": 44.4479,
+    "lon_num": 26.0979
+  },
+  {
+    "iso2_cd": "RU",
+    "iso3_cd": "RUS",
+    "ctry_nm": "Russian Federation",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Moscow",
+    "lat_num": 55.7558,
+    "lon_num": 37.6176
+  },
+  {
+    "iso2_cd": "RW",
+    "iso3_cd": "RWA",
+    "ctry_nm": "Rwanda",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Kigali",
+    "lat_num": -1.95325,
+    "lon_num": 30.0587
+  },
+  {
+    "iso2_cd": "SA",
+    "iso3_cd": "SAU",
+    "ctry_nm": "Saudi Arabia",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Riyadh",
+    "lat_num": 24.6748,
+    "lon_num": 46.6977
+  },
+  {
+    "iso2_cd": "SD",
+    "iso3_cd": "SDN",
+    "ctry_nm": "Sudan",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Khartoum",
+    "lat_num": 15.5932,
+    "lon_num": 32.5363
+  },
+  {
+    "iso2_cd": "SN",
+    "iso3_cd": "SEN",
+    "ctry_nm": "Senegal",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Dakar",
+    "lat_num": 14.7247,
+    "lon_num": -17.4734
+  },
+  {
+    "iso2_cd": "SG",
+    "iso3_cd": "SGP",
+    "ctry_nm": "Singapore",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Singapore",
+    "lat_num": 1.28941,
+    "lon_num": 103.85
+  },
+  {
+    "iso2_cd": "SB",
+    "iso3_cd": "SLB",
+    "ctry_nm": "Solomon Islands",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Honiara",
+    "lat_num": -9.42676,
+    "lon_num": 159.949
+  },
+  {
+    "iso2_cd": "SL",
+    "iso3_cd": "SLE",
+    "ctry_nm": "Sierra Leone",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Freetown",
+    "lat_num": 8.4821,
+    "lon_num": -13.2134
+  },
+  {
+    "iso2_cd": "SV",
+    "iso3_cd": "SLV",
+    "ctry_nm": "El Salvador",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "San Salvador",
+    "lat_num": 13.7034,
+    "lon_num": -89.2073
+  },
+  {
+    "iso2_cd": "SM",
+    "iso3_cd": "SMR",
+    "ctry_nm": "San Marino",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "San Marino",
+    "lat_num": 43.9322,
+    "lon_num": 12.4486
+  },
+  {
+    "iso2_cd": "SO",
+    "iso3_cd": "SOM",
+    "ctry_nm": "Somalia, Fed. Rep.",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Mogadishu",
+    "lat_num": 2.07515,
+    "lon_num": 45.3254
+  },
+  {
+    "iso2_cd": "RS",
+    "iso3_cd": "SRB",
+    "ctry_nm": "Serbia",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Belgrade",
+    "lat_num": 44.8024,
+    "lon_num": 20.4656
+  },
+  {
+    "iso2_cd": "SS",
+    "iso3_cd": "SSD",
+    "ctry_nm": "South Sudan",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Juba",
+    "lat_num": 4.85,
+    "lon_num": 31.6
+  },
+  {
+    "iso2_cd": "ST",
+    "iso3_cd": "STP",
+    "ctry_nm": "Sao Tome and Principe",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Sao Tome",
+    "lat_num": 0.20618,
+    "lon_num": 6.6071
+  },
+  {
+    "iso2_cd": "SR",
+    "iso3_cd": "SUR",
+    "ctry_nm": "Suriname",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Paramaribo",
+    "lat_num": 5.8232,
+    "lon_num": -55.1679
+  },
+  {
+    "iso2_cd": "SK",
+    "iso3_cd": "SVK",
+    "ctry_nm": "Slovak Republic",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Bratislava",
+    "lat_num": 48.1484,
+    "lon_num": 17.1073
+  },
+  {
+    "iso2_cd": "SI",
+    "iso3_cd": "SVN",
+    "ctry_nm": "Slovenia",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Ljubljana",
+    "lat_num": 46.0546,
+    "lon_num": 14.5044
+  },
+  {
+    "iso2_cd": "SE",
+    "iso3_cd": "SWE",
+    "ctry_nm": "Sweden",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Stockholm",
+    "lat_num": 59.3327,
+    "lon_num": 18.0645
+  },
+  {
+    "iso2_cd": "SZ",
+    "iso3_cd": "SWZ",
+    "ctry_nm": "Eswatini",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Mbabane",
+    "lat_num": -26.5225,
+    "lon_num": 31.4659
+  },
+  {
+    "iso2_cd": "SX",
+    "iso3_cd": "SXM",
+    "ctry_nm": "Sint Maarten (Dutch part)",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Philipsburg",
+    "lat_num": null,
+    "lon_num": null
+  },
+  {
+    "iso2_cd": "SC",
+    "iso3_cd": "SYC",
+    "ctry_nm": "Seychelles",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Victoria",
+    "lat_num": -4.6309,
+    "lon_num": 55.4466
+  },
+  {
+    "iso2_cd": "SY",
+    "iso3_cd": "SYR",
+    "ctry_nm": "Syrian Arab Republic",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Damascus",
+    "lat_num": 33.5146,
+    "lon_num": 36.3119
+  },
+  {
+    "iso2_cd": "TC",
+    "iso3_cd": "TCA",
+    "ctry_nm": "Turks and Caicos Islands",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Grand Turk",
+    "lat_num": 21.4602778,
+    "lon_num": -71.141389
+  },
+  {
+    "iso2_cd": "TD",
+    "iso3_cd": "TCD",
+    "ctry_nm": "Chad",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "N'Djamena",
+    "lat_num": 12.1048,
+    "lon_num": 15.0445
+  },
+  {
+    "iso2_cd": "TG",
+    "iso3_cd": "TGO",
+    "ctry_nm": "Togo",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Lome",
+    "lat_num": 6.1228,
+    "lon_num": 1.2255
+  },
+  {
+    "iso2_cd": "TH",
+    "iso3_cd": "THA",
+    "ctry_nm": "Thailand",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Bangkok",
+    "lat_num": 13.7308,
+    "lon_num": 100.521
+  },
+  {
+    "iso2_cd": "TJ",
+    "iso3_cd": "TJK",
+    "ctry_nm": "Tajikistan",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Dushanbe",
+    "lat_num": 38.5878,
+    "lon_num": 68.7864
+  },
+  {
+    "iso2_cd": "TM",
+    "iso3_cd": "TKM",
+    "ctry_nm": "Turkmenistan",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Ashgabat",
+    "lat_num": 37.9509,
+    "lon_num": 58.3794
+  },
+  {
+    "iso2_cd": "TL",
+    "iso3_cd": "TLS",
+    "ctry_nm": "Timor-Leste",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Dili",
+    "lat_num": -8.56667,
+    "lon_num": 125.567
+  },
+  {
+    "iso2_cd": "TO",
+    "iso3_cd": "TON",
+    "ctry_nm": "Tonga",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Nuku'alofa",
+    "lat_num": -21.136,
+    "lon_num": -175.216
+  },
+  {
+    "iso2_cd": "TT",
+    "iso3_cd": "TTO",
+    "ctry_nm": "Trinidad and Tobago",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Port-of-Spain",
+    "lat_num": 10.6596,
+    "lon_num": -61.4789
+  },
+  {
+    "iso2_cd": "TN",
+    "iso3_cd": "TUN",
+    "ctry_nm": "Tunisia",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Tunis",
+    "lat_num": 36.7899,
+    "lon_num": 10.21
+  },
+  {
+    "iso2_cd": "TR",
+    "iso3_cd": "TUR",
+    "ctry_nm": "Turkiye",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Ankara",
+    "lat_num": 39.7153,
+    "lon_num": 32.3606
+  },
+  {
+    "iso2_cd": "TV",
+    "iso3_cd": "TUV",
+    "ctry_nm": "Tuvalu",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Funafuti",
+    "lat_num": -8.6314877,
+    "lon_num": 179.089567
+  },
+  {
+    "iso2_cd": "TZ",
+    "iso3_cd": "TZA",
+    "ctry_nm": "Tanzania",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Dodoma",
+    "lat_num": -6.17486,
+    "lon_num": 35.7382
+  },
+  {
+    "iso2_cd": "UG",
+    "iso3_cd": "UGA",
+    "ctry_nm": "Uganda",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Kampala",
+    "lat_num": 0.314269,
+    "lon_num": 32.5729
+  },
+  {
+    "iso2_cd": "UA",
+    "iso3_cd": "UKR",
+    "ctry_nm": "Ukraine",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Kiev",
+    "lat_num": 50.4536,
+    "lon_num": 30.5038
+  },
+  {
+    "iso2_cd": "UY",
+    "iso3_cd": "URY",
+    "ctry_nm": "Uruguay",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Montevideo",
+    "lat_num": -34.8941,
+    "lon_num": -56.0675
+  },
+  {
+    "iso2_cd": "US",
+    "iso3_cd": "USA",
+    "ctry_nm": "United States",
+    "rgn_nm": "North America",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Washington D.C.",
+    "lat_num": 38.8895,
+    "lon_num": -77.032
+  },
+  {
+    "iso2_cd": "UZ",
+    "iso3_cd": "UZB",
+    "ctry_nm": "Uzbekistan",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Tashkent",
+    "lat_num": 41.3052,
+    "lon_num": 69.269
+  },
+  {
+    "iso2_cd": "VC",
+    "iso3_cd": "VCT",
+    "ctry_nm": "St. Vincent and the Grenadines",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Kingstown",
+    "lat_num": 13.2035,
+    "lon_num": -61.2653
+  },
+  {
+    "iso2_cd": "VE",
+    "iso3_cd": "VEN",
+    "ctry_nm": "Venezuela, RB",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Caracas",
+    "lat_num": 9.08165,
+    "lon_num": -69.8371
+  },
+  {
+    "iso2_cd": "VG",
+    "iso3_cd": "VGB",
+    "ctry_nm": "British Virgin Islands",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Road Town",
+    "lat_num": 18.431389,
+    "lon_num": -64.623056
+  },
+  {
+    "iso2_cd": "VI",
+    "iso3_cd": "VIR",
+    "ctry_nm": "Virgin Islands (U.S.)",
+    "rgn_nm": "Latin America & Caribbean ",
+    "inc_lvl_cd": "High income",
+    "cap_city_nm": "Charlotte Amalie",
+    "lat_num": 18.3358,
+    "lon_num": -64.8963
+  },
+  {
+    "iso2_cd": "VN",
+    "iso3_cd": "VNM",
+    "ctry_nm": "Viet Nam",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Hanoi",
+    "lat_num": 21.0069,
+    "lon_num": 105.825
+  },
+  {
+    "iso2_cd": "VU",
+    "iso3_cd": "VUT",
+    "ctry_nm": "Vanuatu",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Port-Vila",
+    "lat_num": -17.7404,
+    "lon_num": 168.321
+  },
+  {
+    "iso2_cd": "WS",
+    "iso3_cd": "WSM",
+    "ctry_nm": "Samoa",
+    "rgn_nm": "East Asia & Pacific",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Apia",
+    "lat_num": -13.8314,
+    "lon_num": -171.752
+  },
+  {
+    "iso2_cd": "XK",
+    "iso3_cd": "XKX",
+    "ctry_nm": "Kosovo",
+    "rgn_nm": "Europe & Central Asia",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Pristina",
+    "lat_num": 42.565,
+    "lon_num": 20.926
+  },
+  {
+    "iso2_cd": "YE",
+    "iso3_cd": "YEM",
+    "ctry_nm": "Yemen, Rep.",
+    "rgn_nm": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inc_lvl_cd": "Low income",
+    "cap_city_nm": "Sana'a",
+    "lat_num": 15.352,
+    "lon_num": 44.2075
+  },
+  {
+    "iso2_cd": "ZA",
+    "iso3_cd": "ZAF",
+    "ctry_nm": "South Africa",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Upper middle income",
+    "cap_city_nm": "Pretoria",
+    "lat_num": -25.746,
+    "lon_num": 28.1871
+  },
+  {
+    "iso2_cd": "ZM",
+    "iso3_cd": "ZMB",
+    "ctry_nm": "Zambia",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Lusaka",
+    "lat_num": -15.3982,
+    "lon_num": 28.2937
+  },
+  {
+    "iso2_cd": "ZW",
+    "iso3_cd": "ZWE",
+    "ctry_nm": "Zimbabwe",
+    "rgn_nm": "Sub-Saharan Africa ",
+    "inc_lvl_cd": "Lower middle income",
+    "cap_city_nm": "Harare",
+    "lat_num": -17.8312,
+    "lon_num": 31.0672
+  }
+]
