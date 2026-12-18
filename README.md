@@ -1,4 +1,14 @@
-# SchemaPulse
+<div align="center">
+  <img src="assets/schemapulse-icon.svg" alt="SchemaPulse Icon" width="84" height="84" />
+  <h1>SchemaPulse</h1>
+  <p><strong>AI Database Control Plane, Postgres Health &amp; Read-Only SQL Sandbox</strong></p>
+  <p>
+    <a href="docs/user-guide.md">User Guide</a> &bull;
+    <a href="https://github.com/Kennny7/evalgrid">EvalGrid</a> &bull;
+    <a href="https://github.com/Kennny7/veriloop">VeriLoop</a> &bull;
+    <a href="LICENSE">MIT License</a>
+  </p>
+</div>
 
 **Version:** `v0.1.0` | **License:** MIT | **Topic:** DB Exploration for AI Workflows in Production & Postgres Usage in Deployments | **Role:** Service #2 (AI Database Control Plane & Schema Introspection Service) | **Stack:** FastAPI, psycopg3, SQLAlchemy, sqlglot, LangGraph, PostgreSQL (pgvector), PgBouncer, YugabyteDB, Milvus, MinIO, Redis, Prometheus, Langfuse, ELK, Angular
 
